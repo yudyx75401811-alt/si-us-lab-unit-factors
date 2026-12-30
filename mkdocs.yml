@@ -1,0 +1,8 @@
+site_name: SI ↔ US Clinical Lab Unit Conversion Factors (60 Analytes)
+site_description: Open MIT-licensed IUPAC, IFCC, WHO, and AMA mathematical unit conversion factors between international SI and US clinical laboratory units.
+site_url: https://si-us-lab-unit-factors.readthedocs.io/
+repo_url: https://github.com/yudyx75401811-alt/si-us-lab-unit-factors
+theme:
+  name: readthedocs
+nav:
+  - Conversion Factors Reference: index.md
